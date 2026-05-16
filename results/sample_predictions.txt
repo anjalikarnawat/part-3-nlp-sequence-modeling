@@ -1,0 +1,10 @@
+WRONG | Actual: positive   | Predicted: neutral    | Message: dashboard working well happy service
+CORRECT | Actual: neutral    | Predicted: neutral    | Message: share status service plan request
+WRONG | Actual: negative   | Predicted: neutral    | Message: product quality bad regret purchasing
+CORRECT | Actual: neutral    | Predicted: neutral    | Message: need help finding invoice last order please respond soon possible
+WRONG | Actual: negative   | Predicted: neutral    | Message: app crashes whenever try use notifications please respond soon possible
+WRONG | Actual: negative   | Predicted: neutral    | Message: internet speed slow customer care helping
+WRONG | Actual: positive   | Predicted: neutral    | Message: insurance policy working well happy service
+WRONG | Actual: negative   | Predicted: neutral    | Message: unhappy account worked since last week
+CORRECT | Actual: neutral    | Predicted: neutral    | Message: share status account request
+WRONG | Actual: negative   | Predicted: neutral    | Message: product quality bad regret purchasing

@@ -1,0 +1,17 @@
+# Dataset - do not upload to GitHub
+customer_support_text_classification.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

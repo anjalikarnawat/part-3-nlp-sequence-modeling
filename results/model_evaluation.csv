@@ -1,0 +1,4 @@
+Model,Accuracy
+Naive Bayes + BoW,1.0
+Logistic Regression + TF-IDF,1.0
+LSTM,0.35
